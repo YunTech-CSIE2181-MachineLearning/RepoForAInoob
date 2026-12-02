@@ -1,0 +1,10 @@
+path,label,score_defect
+data/mvtec_ad/bottle/test/broken_large/000.png,1,0.9935619831085205
+data/mvtec_ad/bottle/test/broken_large/003.png,1,0.9985918402671814
+data/mvtec_ad/bottle/test/broken_large/016.png,1,0.9980869293212891
+data/mvtec_ad/bottle/test/broken_large/018.png,1,0.9995895028114319
+data/mvtec_ad/bottle/test/broken_small/004.png,1,0.9975520968437195
+data/mvtec_ad/bottle/test/broken_small/007.png,1,0.9932687878608704
+data/mvtec_ad/bottle/test/contamination/016.png,1,0.9217911958694458
+data/mvtec_ad/bottle/test/good/000.png,0,0.03830207511782646
+data/mvtec_ad/bottle/test/good/010.png,0,0.007777981925755739

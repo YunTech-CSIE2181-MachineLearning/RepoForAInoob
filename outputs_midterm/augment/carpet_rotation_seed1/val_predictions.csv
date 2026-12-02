@@ -1,0 +1,13 @@
+path,label,score_defect
+data/mvtec_ad/carpet/test/color/008.png,1,0.9611542224884033
+data/mvtec_ad/carpet/test/good/001.png,0,0.25402921438217163
+data/mvtec_ad/carpet/test/good/010.png,0,0.007689844351261854
+data/mvtec_ad/carpet/test/good/024.png,0,0.006953446194529533
+data/mvtec_ad/carpet/test/hole/009.png,1,0.974393367767334
+data/mvtec_ad/carpet/test/hole/011.png,1,0.9317919611930847
+data/mvtec_ad/carpet/test/hole/015.png,1,0.9757543802261353
+data/mvtec_ad/carpet/test/metal_contamination/000.png,1,0.8515232801437378
+data/mvtec_ad/carpet/test/metal_contamination/012.png,1,0.9171110987663269
+data/mvtec_ad/carpet/test/metal_contamination/014.png,1,0.8491940498352051
+data/mvtec_ad/carpet/test/thread/004.png,1,0.9897111058235168
+data/mvtec_ad/carpet/test/thread/011.png,1,0.6909075975418091

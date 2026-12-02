@@ -1,0 +1,11 @@
+path,label,score_defect
+data/mvtec_ad/transistor/test/cut_lead/001.png,1,0.2639194130897522
+data/mvtec_ad/transistor/test/cut_lead/008.png,1,0.2737080156803131
+data/mvtec_ad/transistor/test/good/005.png,0,0.19323554635047913
+data/mvtec_ad/transistor/test/good/010.png,0,0.2813607156276703
+data/mvtec_ad/transistor/test/good/016.png,0,0.29393890500068665
+data/mvtec_ad/transistor/test/good/031.png,0,0.13337869942188263
+data/mvtec_ad/transistor/test/good/045.png,0,0.1660892367362976
+data/mvtec_ad/transistor/test/good/052.png,0,0.17145541310310364
+data/mvtec_ad/transistor/test/misplaced/000.png,1,0.4384043514728546
+data/mvtec_ad/transistor/test/misplaced/002.png,1,0.8498472571372986

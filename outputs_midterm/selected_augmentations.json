@@ -1,0 +1,14 @@
+{
+  "method": "per-category validation AUROC mean over 3 seeds, tie by mean val loss and no augmentation",
+  "heldout_used": false,
+  "hyperparameters": {
+    "optimizer": "adamw",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0
+  },
+  "selected_augmentation_by_category": {
+    "carpet": "gaussian_blur",
+    "bottle": "color_jitter",
+    "transistor": "none"
+  }
+}

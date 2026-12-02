@@ -1,0 +1,13 @@
+rank,optimizer,learning_rate,weight_decay,best_val_auroc,best_val_loss,best_epoch,directory
+1,adamw,0.0001,0.0,1.0,0.23312882582346597,19,search/carpet_adamw_lr1e-4_wd0_seed0
+2,adamw,0.0001,0.05,1.0,0.23376917839050293,19,search/carpet_adamw_lr1e-4_wd0p05_seed0
+3,adamw,0.001,0.0,0.9259259259259259,0.232686976591746,5,search/carpet_adamw_lr1e-3_wd0_seed0
+4,adamw,0.001,0.05,0.9259259259259259,0.31202218929926556,5,search/carpet_adamw_lr1e-3_wd0p05_seed0
+5,adamw,1e-05,0.05,0.7407407407407408,0.5755857626597086,1,search/carpet_adamw_lr1e-5_wd0p05_seed0
+6,adamw,1e-05,0.0,0.7407407407407408,0.5755965709686279,1,search/carpet_adamw_lr1e-5_wd0_seed0
+7,sgd,1e-05,0.05,0.7407407407407408,0.5761240323384603,1,search/carpet_sgd_lr1e-5_wd0p05_seed0
+8,sgd,1e-05,0.0,0.7407407407407408,0.5761456886927286,1,search/carpet_sgd_lr1e-5_wd0_seed0
+9,sgd,0.001,0.05,0.5555555555555556,0.5413482983907064,2,search/carpet_sgd_lr1e-3_wd0p05_seed0
+10,sgd,0.001,0.0,0.5555555555555556,0.5413882335027059,2,search/carpet_sgd_lr1e-3_wd0_seed0
+11,sgd,0.0001,0.0,0.37037037037037035,0.5654944578806559,4,search/carpet_sgd_lr1e-4_wd0_seed0
+12,sgd,0.0001,0.05,0.37037037037037035,0.5655638376871744,4,search/carpet_sgd_lr1e-4_wd0p05_seed0

@@ -1,0 +1,51 @@
+{
+  "spec": {
+    "protocol": "track-a-midterm-finetune-v1",
+    "code_sha256": "867249fec96bc95d95b69b668710c93f2476b90fa1e698f0419d083211d26fe9",
+    "category": "bottle",
+    "seed": 0,
+    "strategy": "ImageNet ResNet-18 full fine-tuning",
+    "augmentation": "none",
+    "optimizer": "adamw",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0,
+    "momentum": null,
+    "scheduler": "CosineAnnealingLR",
+    "train_loss": "class_weighted_cross_entropy",
+    "val_loss": "unweighted_cross_entropy",
+    "best_epoch_selection": "min_validation_loss",
+    "max_epochs": 30,
+    "early_stopping_patience": 6,
+    "batch_size": 16,
+    "split_seed": 42,
+    "split_csv_sha256": "1ea3fce139736c2460bf1b428815de45bbb57e11c9e2669591bad1bdc65f7169",
+    "input_size": 224,
+    "cache_size": 256,
+    "pretrained_weights": "ResNet18_Weights.IMAGENET1K_V1",
+    "normalize_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalize_std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "signature": "0e3af1f6a2d16bc1eaf3519392ea1305600254e1c673751ffbd6b7631b6c2f04",
+  "status": "complete",
+  "epoch": 26,
+  "epochs_run": 26,
+  "best_epoch": 20,
+  "best_val_loss": 0.04358863168292575,
+  "best_val_auroc": 1.0,
+  "bad_epochs": 6,
+  "train_count": 32,
+  "val_count": 9,
+  "elapsed_seconds": 2.92,
+  "git_commit": "920e056",
+  "code_sha256": "867249fec96bc95d95b69b668710c93f2476b90fa1e698f0419d083211d26fe9",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4060"
+}
