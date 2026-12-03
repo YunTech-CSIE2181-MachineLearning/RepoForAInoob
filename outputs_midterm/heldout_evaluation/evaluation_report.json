@@ -1,0 +1,67 @@
+{
+  "protocol": "track-a-heldout-evaluation-v1",
+  "completed_at_utc": "2026-12-02T03:48:25.794827+00:00",
+  "metrics_and_definitions": {
+    "auroc": "Held-out image-level AUROC, full continuous defect score ranking",
+    "recall_at_10pct_fpr": "Maximum empirical held-out TPR on ROC at FPR <= 0.10; not used for threshold/model tuning",
+    "threshold_recall_and_confusion": "Using previously fixed per-seed validation threshold (FPR <= 0.10 on validation)",
+    "std": "Sample standard deviation (ddof=1), across seeds"
+  },
+  "selected_models": [
+    {
+      "category": "carpet",
+      "seed": 0,
+      "augmentation": "gaussian_blur"
+    },
+    {
+      "category": "carpet",
+      "seed": 1,
+      "augmentation": "gaussian_blur"
+    },
+    {
+      "category": "carpet",
+      "seed": 2,
+      "augmentation": "gaussian_blur"
+    },
+    {
+      "category": "bottle",
+      "seed": 0,
+      "augmentation": "color_jitter"
+    },
+    {
+      "category": "bottle",
+      "seed": 1,
+      "augmentation": "color_jitter"
+    },
+    {
+      "category": "bottle",
+      "seed": 2,
+      "augmentation": "color_jitter"
+    },
+    {
+      "category": "transistor",
+      "seed": 0,
+      "augmentation": "none"
+    },
+    {
+      "category": "transistor",
+      "seed": 1,
+      "augmentation": "none"
+    },
+    {
+      "category": "transistor",
+      "seed": 2,
+      "augmentation": "none"
+    }
+  ],
+  "error_examples": {
+    "FN": 3,
+    "FP": 3
+  },
+  "limitations": [
+    "Small held-out sets; metric values are discrete and uncertain",
+    "Validation threshold selection is particularly conservative because validation normal counts are small",
+    "No model, augmentation, optimizer, or threshold was re-selected using held-out outcomes",
+    "If fewer than 3 distinct FNs or FPs exist, report all available examples; do not invent errors"
+  ]
+}

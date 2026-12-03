@@ -1,0 +1,20 @@
+{
+  "category": "bottle",
+  "seed": 2,
+  "augmentation": "color_jitter",
+  "heldout_count": 42,
+  "heldout_good_count": 10,
+  "heldout_defect_count": 32,
+  "auroc": 1.0,
+  "recall_at_10pct_fpr": 1.0,
+  "validation_threshold": 0.001669105375185609,
+  "validation_fpr": 0.0,
+  "validation_recall": 1.0,
+  "tn": 4,
+  "fp": 6,
+  "fn": 0,
+  "tp": 32,
+  "threshold_recall": 1.0,
+  "threshold_fpr": 0.6,
+  "threshold_accuracy": 0.8571428571428571
+}

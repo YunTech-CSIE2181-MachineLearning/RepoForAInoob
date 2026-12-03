@@ -1,0 +1,20 @@
+{
+  "category": "transistor",
+  "seed": 1,
+  "augmentation": "none",
+  "heldout_count": 50,
+  "heldout_good_count": 30,
+  "heldout_defect_count": 20,
+  "auroc": 0.8916666666666667,
+  "recall_at_10pct_fpr": 0.7,
+  "validation_threshold": 0.20240455865859988,
+  "validation_fpr": 0.0,
+  "validation_recall": 1.0,
+  "tn": 23,
+  "fp": 7,
+  "fn": 3,
+  "tp": 17,
+  "threshold_recall": 0.85,
+  "threshold_fpr": 0.23333333333333334,
+  "threshold_accuracy": 0.8
+}

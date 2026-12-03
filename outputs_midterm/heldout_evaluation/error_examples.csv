@@ -1,0 +1,7 @@
+rank,category,seed,augmentation,path,defect_type,mask,label,score_defect,validation_threshold,predicted_label,outcome
+1,transistor,1,none,data/mvtec_ad/transistor/test/cut_lead/007.png,cut_lead,data/mvtec_ad/transistor/ground_truth/cut_lead/007_mask.png,1,0.008115104399621487,0.20240455865859988,0,FN
+2,transistor,2,none,data/mvtec_ad/transistor/test/bent_lead/002.png,bent_lead,data/mvtec_ad/transistor/ground_truth/bent_lead/002_mask.png,1,0.01977015659213066,0.29669243097305303,0,FN
+3,transistor,1,none,data/mvtec_ad/transistor/test/damaged_case/003.png,damaged_case,data/mvtec_ad/transistor/ground_truth/damaged_case/003_mask.png,1,0.051815614104270935,0.20240455865859988,0,FN
+1,transistor,2,none,data/mvtec_ad/transistor/test/good/013.png,good,,0,0.9284380078315735,0.29669243097305303,1,FP
+2,transistor,2,none,data/mvtec_ad/transistor/test/good/017.png,good,,0,0.6681044101715088,0.29669243097305303,1,FP
+3,carpet,1,gaussian_blur,data/mvtec_ad/carpet/test/good/026.png,good,,0,0.6537328958511353,0.17968717217445376,1,FP

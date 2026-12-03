@@ -1,0 +1,20 @@
+{
+  "category": "carpet",
+  "seed": 1,
+  "augmentation": "gaussian_blur",
+  "heldout_count": 59,
+  "heldout_good_count": 14,
+  "heldout_defect_count": 45,
+  "auroc": 1.0,
+  "recall_at_10pct_fpr": 1.0,
+  "validation_threshold": 0.17968717217445376,
+  "validation_fpr": 0.0,
+  "validation_recall": 1.0,
+  "tn": 9,
+  "fp": 5,
+  "fn": 0,
+  "tp": 45,
+  "threshold_recall": 1.0,
+  "threshold_fpr": 0.35714285714285715,
+  "threshold_accuracy": 0.9152542372881356
+}

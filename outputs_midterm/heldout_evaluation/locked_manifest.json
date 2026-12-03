@@ -1,0 +1,85 @@
+{
+  "protocol": "track-a-heldout-evaluation-v1",
+  "selection_config_sha256": "bf13679654915fd50cf681365877698392e22c0ac0b0cdb160ac86b320cb6cd2",
+  "selection_augmentations_sha256": "409e48f18ea442ffa17b30cca11d43416d76eafabf2ea363666bec344be9117e",
+  "score": "softmax(class_defect)",
+  "positive_label": 1,
+  "decision": "score_defect >= validation_threshold",
+  "validation_threshold_policy": "most permissive empirical threshold with validation FPR <= 0.10, conservative on ties",
+  "heldout_recall_at_10pct_fpr": "max held-out ROC TPR over points with held-out FPR <= 0.10; evaluation metric only",
+  "target_fpr": 0.1,
+  "runs": [
+    {
+      "category": "carpet",
+      "seed": 0,
+      "augmentation": "gaussian_blur",
+      "checkpoint_sha256": "3bcea5137547cfeb848e98c69006fa9cc7fa9a09d2b5d878e8145bce742e41e4",
+      "split_sha256": "a7d706f681e84a8e87d152bcf3100b4e9ba0ace3ddaaafc716984c920e3ac755",
+      "validation_threshold": 0.08326712995767595
+    },
+    {
+      "category": "carpet",
+      "seed": 1,
+      "augmentation": "gaussian_blur",
+      "checkpoint_sha256": "5d58a8538b989ba9eaba2904ea15f36e353c739fe82359cd1cf04148c9b69898",
+      "split_sha256": "a7d706f681e84a8e87d152bcf3100b4e9ba0ace3ddaaafc716984c920e3ac755",
+      "validation_threshold": 0.17968717217445376
+    },
+    {
+      "category": "carpet",
+      "seed": 2,
+      "augmentation": "gaussian_blur",
+      "checkpoint_sha256": "d099747982cd81d0d235c34bccaf42aa350ff926f7be7156b6f0329e94a5324f",
+      "split_sha256": "a7d706f681e84a8e87d152bcf3100b4e9ba0ace3ddaaafc716984c920e3ac755",
+      "validation_threshold": 0.21864655613899234
+    },
+    {
+      "category": "bottle",
+      "seed": 0,
+      "augmentation": "color_jitter",
+      "checkpoint_sha256": "67ba2648d79180eaa3c9adc61732255952f5cf5b3c62824f5117ba300da194ad",
+      "split_sha256": "1ea3fce139736c2460bf1b428815de45bbb57e11c9e2669591bad1bdc65f7169",
+      "validation_threshold": 0.047127358615398414
+    },
+    {
+      "category": "bottle",
+      "seed": 1,
+      "augmentation": "color_jitter",
+      "checkpoint_sha256": "c3184144ef1d5040bd7e18d7c5868d63d7a0c0afc56408eb5ff9cb2535a2fc31",
+      "split_sha256": "1ea3fce139736c2460bf1b428815de45bbb57e11c9e2669591bad1bdc65f7169",
+      "validation_threshold": 0.0009923297911882403
+    },
+    {
+      "category": "bottle",
+      "seed": 2,
+      "augmentation": "color_jitter",
+      "checkpoint_sha256": "df07a203b5121590be4cefcefaa4370792d3c78c267b109a7ae811ce1c7e135b",
+      "split_sha256": "1ea3fce139736c2460bf1b428815de45bbb57e11c9e2669591bad1bdc65f7169",
+      "validation_threshold": 0.001669105375185609
+    },
+    {
+      "category": "transistor",
+      "seed": 0,
+      "augmentation": "none",
+      "checkpoint_sha256": "9c13f336bc8359dc2f9dad5f13ad6a93cd7631d2290c05463343229402a5245c",
+      "split_sha256": "079d0a7bce80a4108d1b912867e17da0dbb5b32e57193cf8738176d4cb2e04ec",
+      "validation_threshold": 0.21159629523754123
+    },
+    {
+      "category": "transistor",
+      "seed": 1,
+      "augmentation": "none",
+      "checkpoint_sha256": "dc7ea886be8720a59b48120550cd7e66017bb08579bcc9e767034e6c574875ed",
+      "split_sha256": "079d0a7bce80a4108d1b912867e17da0dbb5b32e57193cf8738176d4cb2e04ec",
+      "validation_threshold": 0.20240455865859988
+    },
+    {
+      "category": "transistor",
+      "seed": 2,
+      "augmentation": "none",
+      "checkpoint_sha256": "18f414eaee8d4fae70504e7dd587f268f5cd7e187ffa975e3b8a2f13bbcbf5d0",
+      "split_sha256": "079d0a7bce80a4108d1b912867e17da0dbb5b32e57193cf8738176d4cb2e04ec",
+      "validation_threshold": 0.29669243097305303
+    }
+  ]
+}
